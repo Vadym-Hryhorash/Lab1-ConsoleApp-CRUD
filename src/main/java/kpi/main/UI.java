@@ -17,6 +17,8 @@ public class UI {
         System.out.println("10. Показати інформацію про школу");
         System.out.println("11. Подивитись середній бал серед усіх учнів в конкретних дисциплінах");
         System.out.println("12. Змінити рік навчання учня");
+        System.out.println("13. Експортувати список студентів в файл students.txt");
+        System.out.println("14. Імпортувати список студентів з файлу students.txt");
         System.out.println("0. Вихід");
         System.out.println("---------------------------------");
     }

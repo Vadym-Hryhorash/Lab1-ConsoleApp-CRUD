@@ -40,7 +40,9 @@ public class School {
         }
         this.foundationYear = foundationYear;
     }
-
+    public void setStudents(List<Student> students){
+        this.students = students;
+    }
     public int getSchoolAge() {
         return Year.now().getValue() - foundationYear;
     }

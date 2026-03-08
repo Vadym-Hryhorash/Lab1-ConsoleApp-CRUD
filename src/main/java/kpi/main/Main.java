@@ -7,6 +7,8 @@ import java.util.Scanner;
 public class Main {
     public static final Scanner scanner = new Scanner(System.in);
     public static final School school = new School(1990, "№56");
+    public static final DataManager manager = new DataManager();
+    public static final String filePath = "src/main/resources/students.txt";
 
     public static void main(String[] args) {
         System.setOut(new PrintStream(System.out, true, StandardCharsets.UTF_8));
@@ -64,6 +66,12 @@ public class Main {
                         break;
                     case "12":
                         UI.changeStudentYear();
+                        break;
+                    case "13":
+                        manager.exportStudents(school.getStudents(), filePath);
+                        break;
+                    case "14":
+                        school.setStudents(manager.importStudents(school.getDisciplines(), filePath));
                         break;
                     case "0":
                         isRunning = false;
